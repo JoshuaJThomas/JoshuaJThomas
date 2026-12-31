@@ -1,10 +1,10 @@
 # Hi, I'm Joshua
 
-Machine learning engineer finishing an MSc in Artificial Intelligence at NCI (graduating January 2027), based in Cork, Ireland.
+Data analytics graduate finishing an MSc in Artificial Intelligence at NCI (expected January 2027), based in Cork, Ireland.
 
 My main project, GreenWindow, forecasts 48 hours of Irish grid carbon intensity with a 1.6M-parameter PatchTST distilled from a ~48M-parameter Chronos-Bolt model. It runs every morning in GitHub Actions on live EirGrid data and ships as a tested Python package with a FastAPI service, ONNX export and Docker.
 
-Before the MSc I spent two years as a payments and operations data analyst at ShopeePay, managing about €135k a week in merchant payouts with SQL and Python pipelines. My ARIMA forecasts of merchant payouts let the team batch transfers, which cut transaction fees by 5%. I also hold a First Class Honours HDip in Data Analytics (DBS, 2024).
+Before the MSc I spent two years as a payments and operations data analyst at ShopeePay, managing about €135k a week in merchant payouts with SQL and Python pipelines. My ARIMA forecasts of merchant payouts let the team batch transfers, which helped cut transaction fees by 5%. I also hold a First Class Honours HDip in Data Analytics (DBS, 2024).
 
 Portfolio with live demos: **[joshuajthomas.github.io](https://joshuajthomas.github.io)**
 
@@ -19,6 +19,6 @@ Portfolio with live demos: **[joshuajthomas.github.io](https://joshuajthomas.git
 
 **Stack:** Python, PyTorch, scikit-learn, Pandas, SQL, Hugging Face Transformers, FastAPI, ONNX, Docker, GitHub Actions
 
-Looking for ML/AI engineering roles in Cork or fully remote: part-time or internship now, full-time from January 2027 (Stamp 1G, no sponsorship needed).
+Looking for data, AI, software and IT roles in Cork or fully remote: part-time or internship now, with full-time work expected from around April 2027.
 
 joshuajthomas21@gmail.com · [LinkedIn](https://www.linkedin.com/in/joshuajt0)
